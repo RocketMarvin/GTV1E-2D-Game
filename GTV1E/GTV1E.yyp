@@ -19,17 +19,18 @@
   },
   "name":"GTV1E",
   "resources":[
-    {"id":{"name":"Object1","path":"objects/Object1/Object1.yy",},},
+    {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"ob_db","path":"objects/ob_db/ob_db.yy",},},
     {"id":{"name":"Janesroom","path":"rooms/Janesroom/Janesroom.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
-    {"id":{"name":"Sprite2","path":"sprites/Sprite2/Sprite2.yy",},},
+    {"id":{"name":"spr_db","path":"sprites/spr_db/spr_db.yy",},},
+    {"id":{"name":"spr_exp_girl_prts","path":"sprites/spr_exp_girl_prts/spr_exp_girl_prts.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"Janesroom","path":"rooms/Janesroom/Janesroom.yy",},},
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
