@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"_mouseHover",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"_mouseHover",
+  "parent":{
+    "name":"MemoryRoomAssets",
+    "path":"folders/MemoryRoomAssets.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
