@@ -1,22 +1,22 @@
-// Pick up
+// To Pick Up the object
 if (mouse_check_button_pressed(mb_left) && position_meeting(mouse_x, mouse_y, id)) {
     dragging = true;
     drag_offset_x = x - mouse_x;
     drag_offset_y = y - mouse_y;
-    attached_to = noone;   // detach
+    attached_to = noone;   // To detach the object
 }
 
 if (dragging) {
     x = mouse_x + drag_offset_x;
     y = mouse_y + drag_offset_y;
 
-    // Drop
+    // To drop the object in the scene
     if (mouse_check_button_released(mb_left)) {
         dragging = false;
 
-        var _table = instance_place(x, y, table);   // use your object's name
+        var _table = instance_place(x, y, table);   // the object that this object must snap to
         if (_table != noone) {
-            // Sit on top: my bottom edge = table's top edge
+ 
             y = _table.bbox_top - (bbox_bottom - y);
 
             // Stay within the table's width
