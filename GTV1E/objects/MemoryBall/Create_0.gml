@@ -1,8 +1,4 @@
-_value = "_"
-
-grav = 0.5
-
-ysp = 0
-xsp = 0
+memoryText = ""
+popupID = noone
 
 tooltip_visible = false;

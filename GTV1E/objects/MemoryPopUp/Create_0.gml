@@ -1,4 +1,4 @@
-visible = false
-
-offset_y = 30
-
+visible = false;
+gap = 8;
+popupText = "";
+owner = noone;

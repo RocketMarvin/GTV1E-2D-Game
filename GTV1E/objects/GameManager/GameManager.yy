@@ -1,9 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"temp_floor",
-  "eventList":[],
+  "%Name":"GameManager",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":7,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"temp_floor",
+  "name":"GameManager",
   "overriddenProperties":[],
   "parent":{
     "name":"MemoryRoomAssets",
@@ -27,10 +29,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"Sprite8",
-    "path":"sprites/Sprite8/Sprite8.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

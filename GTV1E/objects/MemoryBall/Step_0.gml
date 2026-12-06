@@ -1,14 +1,13 @@
-tooltip_visible = _mouseHover()
+var _mouseHovercheck = point_in_rectangle(
+    mouse_x,
+    mouse_y,
+    bbox_left,
+    bbox_top,
+    bbox_right,
+    bbox_bottom
+);
 
-with (MemoryPopUp)
+if (instance_exists(popupID))
 {
-    visible = other.tooltip_visible;
+    popupID.visible = _mouseHovercheck;
 }
-
-ysp += grav
-
-if(place_meeting(x, y -2, temp_floor)){
-	ysp = 0	
-}
-
-move_and_collide(xsp, ysp, temp_floor)

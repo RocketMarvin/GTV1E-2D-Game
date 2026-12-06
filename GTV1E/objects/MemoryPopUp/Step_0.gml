@@ -1,10 +1,5 @@
-var _ball = instance_find(MemoryBall, 0);
-
-if (_ball != noone)
+if (instance_exists(owner))
 {
-    x = _ball.x;
-    y = _ball.y - offset_y;
-
-    visible = _ball.tooltip_visible;
+    x = owner.x;
+    y = owner.bbox_top - gap - sprite_get_height(sprite_index) / 2;
 }
-
