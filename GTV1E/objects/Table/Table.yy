@@ -6,8 +6,8 @@
   "name":"Table",
   "overriddenProperties":[],
   "parent":{
-    "name":"GTV1E",
-    "path":"GTV1E.yyp",
+    "name":"MemoryRoomAssets",
+    "path":"folders/MemoryRoomAssets.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite3",
-    "path":"sprites/Sprite3/Sprite3.yy",
+    "name":"Sprite12",
+    "path":"sprites/Sprite12/Sprite12.yy",
   },
   "spriteMaskId":null,
   "visible":true,
