@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite16_1",
-    "path":"sprites/Sprite16_1/Sprite16_1.yy",
+    "name":"Sprite16_2",
+    "path":"sprites/Sprite16_2/Sprite16_2.yy",
   },
   "spriteMaskId":{
     "name":"Sprite16_1",
