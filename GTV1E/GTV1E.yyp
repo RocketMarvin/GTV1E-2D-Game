@@ -58,10 +58,10 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"MemoryRoom","path":"rooms/MemoryRoom/MemoryRoom.yy",},},
     {"roomId":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
     {"roomId":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"roomId":{"name":"Room3","path":"rooms/Room3/Room3.yy",},},
-    {"roomId":{"name":"MemoryRoom","path":"rooms/MemoryRoom/MemoryRoom.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
