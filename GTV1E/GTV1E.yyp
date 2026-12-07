@@ -33,7 +33,6 @@
     {"id":{"name":"ValuePopUp","path":"objects/ValuePopUp/ValuePopUp.yy",},},
     {"id":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"id":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"spr_Door1","path":"sprites/spr_Door1/spr_Door1.yy",},},
     {"id":{"name":"spr_Door2","path":"sprites/spr_Door2/spr_Door2.yy",},},
     {"id":{"name":"spr_Door3","path":"sprites/spr_Door3/spr_Door3.yy",},},
@@ -46,7 +45,6 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
   ],
   "templateType":"game",
