@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"table",
+  "%Name":"Table",
   "eventList":[],
   "managed":true,
-  "name":"table",
+  "name":"Table",
   "overriddenProperties":[],
   "parent":{
     "name":"GTV1E",
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite2",
-    "path":"sprites/Sprite2/Sprite2.yy",
+    "name":"Sprite3",
+    "path":"sprites/Sprite3/Sprite3.yy",
   },
   "spriteMaskId":null,
   "visible":true,

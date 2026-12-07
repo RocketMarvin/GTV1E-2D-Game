@@ -12,14 +12,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f3739021-4dbe-48d9-ba5d-32973f8a9e38","name":"f3739021-4dbe-48d9-ba5d-32973f8a9e38","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    
+    {"$GMSpriteFrame":"v1","%Name":"bb6f7363-8023-45e4-91db-069574b9c946","name":"bb6f7363-8023-45e4-91db-069574b9c946","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"f08f479c-8338-4a60-8757-0c8780444410","blendMode":0,"displayName":"default","isLocked":false,"name":"f08f479c-8338-4a60-8757-0c8780444410","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    
+    {"$GMImageLayer":"","%Name":"e775922d-3692-4a97-892d-241a45b734a0","blendMode":0,"displayName":"default","isLocked":false,"name":"e775922d-3692-4a97-892d-241a45b734a0","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Sprite2",
   "nineSlice":null,
