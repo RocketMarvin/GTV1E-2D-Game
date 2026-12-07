@@ -20,7 +20,6 @@
   "name":"GTV1E",
   "resources":[
     {"id":{"name":"Object1","path":"objects/Object1/Object1.yy",},},
-    {"id":{"name":"Table","path":"objects/Table/Table.yy",},},
     {"id":{"name":"Janesroom","path":"rooms/Janesroom/Janesroom.yy",},},
     {"id":{"name":"Meikesroom","path":"rooms/Meikesroom/Meikesroom.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
