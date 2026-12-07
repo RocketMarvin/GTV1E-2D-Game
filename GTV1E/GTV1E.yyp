@@ -33,7 +33,6 @@
     {"id":{"name":"ValuePopUp","path":"objects/ValuePopUp/ValuePopUp.yy",},},
     {"id":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"id":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
-    {"id":{"name":"OPTIONROOM","path":"rooms/OPTIONROOM/OPTIONROOM.yy",},},
     {"id":{"name":"spr_Door1","path":"sprites/spr_Door1/spr_Door1.yy",},},
     {"id":{"name":"spr_Door2","path":"sprites/spr_Door2/spr_Door2.yy",},},
     {"id":{"name":"spr_Door3","path":"sprites/spr_Door3/spr_Door3.yy",},},
@@ -45,7 +44,6 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"OPTIONROOM","path":"rooms/OPTIONROOM/OPTIONROOM.yy",},},
     {"roomId":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
     {"roomId":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
   ],
