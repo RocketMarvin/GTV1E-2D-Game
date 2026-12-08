@@ -41,7 +41,6 @@
     {"id":{"name":"Options","path":"objects/Options/Options.yy",},},
     {"id":{"name":"StartGame","path":"objects/StartGame/StartGame.yy",},},
     {"id":{"name":"Table","path":"objects/Table/Table.yy",},},
-    {"id":{"name":"ValuePopUp","path":"objects/ValuePopUp/ValuePopUp.yy",},},
     {"id":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"id":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
     {"id":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
