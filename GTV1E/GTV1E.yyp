@@ -30,7 +30,6 @@
     {"id":{"name":"obj_door3","path":"objects/obj_door3/obj_door3.yy",},},
     {"id":{"name":"obj_door4","path":"objects/obj_door4/obj_door4.yy",},},
     {"id":{"name":"obj_Fake_door","path":"objects/obj_Fake_door/obj_Fake_door.yy",},},
-    {"id":{"name":"ValuePopUp","path":"objects/ValuePopUp/ValuePopUp.yy",},},
     {"id":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"id":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
     {"id":{"name":"spr_Door1","path":"sprites/spr_Door1/spr_Door1.yy",},},

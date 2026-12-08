@@ -1,4 +1,4 @@
 visible = false;
-gap = 8;
+gap = 35;
 popupText = "";
 owner = noone;

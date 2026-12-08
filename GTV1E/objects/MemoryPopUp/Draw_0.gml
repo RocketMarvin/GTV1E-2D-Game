@@ -1,11 +1,12 @@
 draw_self();
 
-draw_set_color(c_black);
+draw_set_color(c_aqua);
 draw_set_halign(fa_center);
 draw_set_valign(fa_middle);
 draw_text(x, y, popupText);
 
-draw_set_color(c_white);
+show_debug_message("Value of ball: " + popupText);
+
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 depth = owner.depth - 1;

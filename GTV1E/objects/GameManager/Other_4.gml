@@ -10,6 +10,12 @@ for (var i = 0; i < _count; i++)
     var _randomIndex = irandom(array_length(_memoryValues) - 1);
 
     _memoryObjects[i].memoryText = _memoryValues[_randomIndex];
+	
+	show_debug_message("value set " + _memoryObjects[i].memoryText);
 }
 
 var _memory = _memoryObjects[0];
+
+if (_count <= 0){
+	show_debug_message("All values set");
+}
