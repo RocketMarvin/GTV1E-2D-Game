@@ -27,7 +27,7 @@ if (dragging) {
     if (mouse_check_button_released(mb_left)) {
         dragging = false;
 
-        var _table = instance_place(x, y, table);
+        var _table = instance_place(x, y, Slot);
         if (_table != noone) {
             y = _table.bbox_top - (bbox_bottom - y);   // sit on top of the slot
         }
