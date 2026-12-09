@@ -1,5 +1,6 @@
 if (instance_exists(owner))
 {
-    x = owner.x -98;
-    y = owner.bbox_top - gap - sprite_get_height(sprite_index) / 2;
+    x = (owner.bbox_left + owner.bbox_right) / 2;
+    y = owner.bbox_top - gap - 28;
+    popupText = owner.memoryText;
 }

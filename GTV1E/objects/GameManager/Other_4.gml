@@ -1,21 +1,33 @@
-_memoryValues = ["Graduation from school", "First love", "First job", "Reaching your end goal", "Moving from Home", "Last day of summer", "A painfull goodbye", "First concert", "Overcoming a personal fear", "Getting your first pet", "Reuniting with someone special", "Realising you have come far", "Falling asleep in the car as a kid", "First heartbreak", "Late night conversations"];
+_memoryValues = ["Graduation from school", "First love", "First job", "Reaching your end goal", "Moving from Home", "Last day of summer", "A painfull goodbye", "First concert", "Overcoming a personal fear", "Getting your first pet", "Reuniting with someone", "Realising you have come far", "Making your family proud", "First heartbreak", "Late night conversations"];
+var _valueCount = array_length(_memoryValues);
+var _ballCount = instance_number(MemoryBall);
 
-_memoryObjects = [];
-var _count = instance_number(MemoryBall);
-
-for (var i = 0; i < _count; i++)
+if (_ballCount != _valueCount)
 {
-	_memoryObjects[i] = instance_find(MemoryBall, i);
-	
-    var _randomIndex = irandom(array_length(_memoryValues) - 1);
-
-    _memoryObjects[i].memoryText = _memoryValues[_randomIndex];
-	
-	show_debug_message("value set " + _memoryObjects[i].memoryText);
+    show_debug_message("ERROR: " + string(_ballCount) + " MemoryBalls but " + string(_valueCount) + " values. Counts must match.");
+    exit;
 }
 
-var _memory = _memoryObjects[0];
+var _shuffledValues = array_create(_valueCount);
 
-if (_count <= 0){
-	show_debug_message("All values set");
+for (var _copyIndex = 0; _copyIndex < _valueCount; _copyIndex++)
+{
+    _shuffledValues[_copyIndex] = _memoryValues[_copyIndex];
 }
+
+for (var _shuffleIndex = _valueCount - 1; _shuffleIndex > 0; _shuffleIndex--)
+{
+    var _swapIndex = irandom(_shuffleIndex);
+    var _temp = _shuffledValues[_shuffleIndex];
+    _shuffledValues[_shuffleIndex] = _shuffledValues[_swapIndex];
+    _shuffledValues[_swapIndex] = _temp;
+}
+
+for (var _ballIndex = 0; _ballIndex < _ballCount; _ballIndex++)
+{
+    var _ball = instance_find(MemoryBall, _ballIndex);
+    _ball.memoryText = _shuffledValues[_ballIndex];
+    show_debug_message("Value set: " + _ball.memoryText);
+}
+
+show_debug_message("All unique memory values assigned.");
