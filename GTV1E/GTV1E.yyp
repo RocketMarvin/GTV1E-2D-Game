@@ -70,9 +70,9 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"MemoryRoom","path":"rooms/MemoryRoom/MemoryRoom.yy",},},
     {"roomId":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
     {"roomId":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
-    {"roomId":{"name":"MemoryRoom","path":"rooms/MemoryRoom/MemoryRoom.yy",},},
     {"roomId":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"roomId":{"name":"OptionsRoom","path":"rooms/OptionsRoom/OptionsRoom.yy",},},
   ],
