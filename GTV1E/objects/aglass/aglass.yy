@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite21",
-    "path":"sprites/Sprite21/Sprite21.yy",
+    "name":"glasssprite",
+    "path":"sprites/glasssprite/glasssprite.yy",
   },
   "spriteMaskId":null,
   "visible":true,

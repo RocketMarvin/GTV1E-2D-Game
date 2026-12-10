@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite20",
-    "path":"sprites/Sprite20/Sprite20.yy",
+    "name":"clocksprite",
+    "path":"sprites/clocksprite/clocksprite.yy",
   },
   "spriteMaskId":null,
   "visible":true,
