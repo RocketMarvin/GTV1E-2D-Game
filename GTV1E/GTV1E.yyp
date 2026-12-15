@@ -56,6 +56,7 @@
     {"id":{"name":"Circlering","path":"sprites/Circlering/Circlering.yy",},},
     {"id":{"name":"clocksprite","path":"sprites/clocksprite/clocksprite.yy",},},
     {"id":{"name":"glasssprite","path":"sprites/glasssprite/glasssprite.yy",},},
+    {"id":{"name":"Pedestal","path":"sprites/Pedestal/Pedestal.yy",},},
     {"id":{"name":"Rectangle","path":"sprites/Rectangle/Rectangle.yy",},},
     {"id":{"name":"room3","path":"sprites/room3/room3.yy",},},
     {"id":{"name":"spr_Door1","path":"sprites/spr_Door1/spr_Door1.yy",},},
