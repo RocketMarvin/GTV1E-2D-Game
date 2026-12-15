@@ -11,9 +11,9 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"AssumptionRoomAssets","folderPath":"folders/AssumptionRoomAssets.yy","name":"AssumptionRoomAssets","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Shadowroom","folderPath":"folders/Shadowroom.yy","name":"Shadowroom","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Mainmenu","folderPath":"folders/Mainmenu.yy","name":"Mainmenu","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"MemoryRoomAssets","folderPath":"folders/MemoryRoomAssets.yy","name":"MemoryRoomAssets","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Shadowroom","folderPath":"folders/Shadowroom.yy","name":"Shadowroom","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[],
@@ -53,6 +53,7 @@
     {"id":{"name":"Shadowroom","path":"rooms/Shadowroom/Shadowroom.yy",},},
     {"id":{"name":"clocksprite","path":"sprites/clocksprite/clocksprite.yy",},},
     {"id":{"name":"glasssprite","path":"sprites/glasssprite/glasssprite.yy",},},
+    {"id":{"name":"room3","path":"sprites/room3/room3.yy",},},
     {"id":{"name":"spr_Door1","path":"sprites/spr_Door1/spr_Door1.yy",},},
     {"id":{"name":"spr_Door2","path":"sprites/spr_Door2/spr_Door2.yy",},},
     {"id":{"name":"spr_Door3","path":"sprites/spr_Door3/spr_Door3.yy",},},
