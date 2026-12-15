@@ -2,6 +2,7 @@ persistent = true;
 
 global.game_settings = {
     brightness: 1.0,
+    mouse_sensitivity: 1.0,
     high_contrast: false,
     colorblind_mode: 0,
 

@@ -1,6 +1,6 @@
 var _mouseHovercheck = point_in_rectangle(
-    mouse_x,
-    mouse_y,
+    global.cursor_x,
+    global.cursor_y,
     bbox_left,
     bbox_top,
     bbox_right,
@@ -13,18 +13,18 @@ if (instance_exists(popupID))
 }
 
 // Pick up the ball
-if (mouse_check_button_pressed(mb_left) && position_meeting(mouse_x, mouse_y, id)) {
+if (global.cursor_pressed && position_meeting(global.cursor_x, global.cursor_y, id)) {
     dragging = true;
-    drag_offset_x = x - mouse_x;
-    drag_offset_y = y - mouse_y;
+    drag_offset_x = x - global.cursor_x;
+    drag_offset_y = y - global.cursor_y;
 }
 
 // Drag and drop
 if (dragging) {
-    x = mouse_x + drag_offset_x;
-    y = mouse_y + drag_offset_y;
+    x = global.cursor_x + drag_offset_x;
+    y = global.cursor_y + drag_offset_y;
 
-    if (mouse_check_button_released(mb_left)) {
+    if (global.cursor_released) {
         dragging = false;
 
         var _table = instance_place(x, y, Slot);
