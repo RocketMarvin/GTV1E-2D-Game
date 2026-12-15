@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"AssumptionRoomAssets","folderPath":"folders/AssumptionRoomAssets.yy","name":"AssumptionRoomAssets","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Shadowroom","folderPath":"folders/Shadowroom.yy","name":"Shadowroom","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Mainmenu","folderPath":"folders/Mainmenu.yy","name":"Mainmenu","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"MemoryRoomAssets","folderPath":"folders/MemoryRoomAssets.yy","name":"MemoryRoomAssets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Options","folderPath":"folders/Options.yy","name":"Options","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -52,6 +53,7 @@
     {"id":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
     {"id":{"name":"MemoryRoom","path":"rooms/MemoryRoom/MemoryRoom.yy",},},
     {"id":{"name":"OptionsRoom","path":"rooms/OptionsRoom/OptionsRoom.yy",},},
+    {"id":{"name":"Shadowroom","path":"rooms/Shadowroom/Shadowroom.yy",},},
     {"id":{"name":"clocksprite","path":"sprites/clocksprite/clocksprite.yy",},},
     {"id":{"name":"glasssprite","path":"sprites/glasssprite/glasssprite.yy",},},
     {"id":{"name":"spr_Door1","path":"sprites/spr_Door1/spr_Door1.yy",},},
@@ -86,6 +88,7 @@
     {"roomId":{"name":"MemoryBallFeature","path":"rooms/MemoryBallFeature/MemoryBallFeature.yy",},},
     {"roomId":{"name":"AssumptionRoom","path":"rooms/AssumptionRoom/AssumptionRoom.yy",},},
     {"roomId":{"name":"OptionsRoom","path":"rooms/OptionsRoom/OptionsRoom.yy",},},
+    {"roomId":{"name":"Shadowroom","path":"rooms/Shadowroom/Shadowroom.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
