@@ -1,0 +1,13 @@
+rotation = 0;
+selected = false;
+
+shadow_sprites = [
+    rectangleshadowNS,
+    rectangle_shadowEW,
+    shadowcube,
+ 
+];
+
+shadow_x = 576;
+shadow_y = 120;
+shadow_scale = 5;

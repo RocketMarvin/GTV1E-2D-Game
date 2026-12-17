@@ -1,1 +1,1 @@
-room_goto(MemoryRoom);
+room_goto(Shadowroom);
