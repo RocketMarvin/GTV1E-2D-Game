@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_start_button",
+    "path":"sprites/spr_start_button/spr_start_button.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
