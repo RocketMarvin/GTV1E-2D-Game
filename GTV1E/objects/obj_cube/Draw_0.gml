@@ -1,10 +1,10 @@
 
-// Draw the cube
 draw_self();
 
-// Draw the matching shadow
+var current_shadow = shadow_sprites[rotation];
+
 draw_sprite(
-    shadow_sprites[rotation],
+    current_shadow,
     0,
     shadow_x,
     shadow_y
