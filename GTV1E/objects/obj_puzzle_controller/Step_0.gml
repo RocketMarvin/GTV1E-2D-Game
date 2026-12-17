@@ -5,6 +5,6 @@ if (!puzzle_solved)
         obj_prism.shadow_sprites[obj_prism.rotation] == shadowcube)
     {
         puzzle_solved = true;
-        show_message("The ancient key has been formed!");
+        show_message("You've formed the Key!");
     }
 }
