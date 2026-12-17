@@ -5,9 +5,9 @@ shadow_sprites = [
     rectangleshadowNS,
     rectangle_shadowEW,
     shadowcube,
-    shadowdiamond, 
+	shadowdiamond,
 ];
 
-shadow_x = 960;
+shadow_x = 192;
 shadow_y = 120;
 shadow_scale = 5;
