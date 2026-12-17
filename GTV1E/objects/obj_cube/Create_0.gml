@@ -1,13 +1,13 @@
-
 rotation = 0;
 selected = false;
 
 shadow_sprites = [
-    shadowcube,
-    shadowdiamond,
+    rectangleshadowNS,
     rectangle_shadowEW,
-    rectangleshadowNS
+    shadowcube,
+    shadowdiamond, 
 ];
 
-shadow_x = 672;
-shadow_y = 192;
+shadow_x = 960;
+shadow_y = 120;
+shadow_scale = 5;

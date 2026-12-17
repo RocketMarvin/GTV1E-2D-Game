@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"Pedestal",
+  "%Name":"spr_cylinder",
   "bboxMode":0,
   "bbox_bottom":187,
   "bbox_left":183,
@@ -21,7 +21,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"a967ef8e-1e90-4ec4-b187-a3af478e60cc","blendMode":0,"displayName":"default","isLocked":false,"name":"a967ef8e-1e90-4ec4-b187-a3af478e60cc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Pedestal",
+  "name":"spr_cylinder",
   "nineSlice":{
     "$GMNineSliceData":"",
     "bottom":164,
@@ -52,7 +52,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"Pedestal",
+    "%Name":"spr_cylinder",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -76,7 +76,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Pedestal",
+    "name":"spr_cylinder",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -88,7 +88,7 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d9b0378e-687f-45f3-8ea3-03ba136d5afd","path":"sprites/Pedestal/Pedestal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d9b0378e-687f-45f3-8ea3-03ba136d5afd","path":"sprites/spr_cylinder/spr_cylinder.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"46623bed-fe02-4c08-8350-a716b7fe0a7b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
