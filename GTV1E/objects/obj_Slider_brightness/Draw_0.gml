@@ -1,3 +1,5 @@
+draw_text(var_slider_bar_posx, y - 24, "Brightness");
+
 draw_sprite(var_spr_00, 0, x, y);
 draw_sprite(var_spr_01, 0, var_slider_bar_posx, y);
 

@@ -19,3 +19,5 @@ global.game_settings = {
 
     control_scheme: 0
 };
+
+window_set_fullscreen(true)

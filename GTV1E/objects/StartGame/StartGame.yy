@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite16",
-    "path":"sprites/Sprite16/Sprite16.yy",
+    "name":"spr_start_button",
+    "path":"sprites/spr_start_button/spr_start_button.yy",
   },
   "spriteMaskId":null,
   "visible":true,

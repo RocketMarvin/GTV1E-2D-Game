@@ -2,8 +2,8 @@
   "$GMSprite":"v2",
   "%Name":"Traingles",
   "bboxMode":0,
-  "bbox_bottom":23,
-  "bbox_left":0,
+  "bbox_bottom":26,
+  "bbox_left":5,
   "bbox_right":38,
   "bbox_top":10,
   "collisionKind":1,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"4b4896fc-8d00-4bb9-bba7-5099992086e3","name":"4b4896fc-8d00-4bb9-bba7-5099992086e3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"dab71987-6056-4fb5-ad31-0b825d727625","name":"dab71987-6056-4fb5-ad31-0b825d727625","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":32,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"829e27cc-4b19-4ddf-b96e-ae3c7355d129","blendMode":0,"displayName":"default","isLocked":false,"name":"829e27cc-4b19-4ddf-b96e-ae3c7355d129","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"36161a8c-b367-43fc-8e7c-ce1f2c6564c3","blendMode":0,"displayName":"default","isLocked":false,"name":"36161a8c-b367-43fc-8e7c-ce1f2c6564c3","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"Traingles",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4b4896fc-8d00-4bb9-bba7-5099992086e3","path":"sprites/Traingles/Traingles.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5d751c4e-9b41-4fca-b8b1-c144b845c52b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"dab71987-6056-4fb5-ad31-0b825d727625","path":"sprites/Traingles/Traingles.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9f49eb7b-2e9a-4f90-84b4-29e51e80fe2a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
