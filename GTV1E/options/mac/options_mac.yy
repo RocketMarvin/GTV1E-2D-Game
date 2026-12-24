@@ -2,7 +2,11 @@
   "$GMMacOptions":"",
   "%Name":"macOS",
   "name":"macOS",
+<<<<<<< Updated upstream
   "option_mac_allow_fullscreen":true,
+=======
+  "option_mac_allow_fullscreen":false,
+>>>>>>> Stashed changes
   "option_mac_allow_incoming_network":false,
   "option_mac_allow_outgoing_network":false,
   "option_mac_apple_sign_in":false,
