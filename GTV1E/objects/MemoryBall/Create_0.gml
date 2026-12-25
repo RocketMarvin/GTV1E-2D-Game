@@ -1,3 +1,9 @@
+// The balls read global.cursor_x / cursor_pressed, which obj_mouse_cursor sets.
+// Make sure exactly one cursor exists, whichever room the game starts in.
+if (!instance_exists(obj_mouse_cursor)) {
+    instance_create_depth(0, 0, -10000, obj_mouse_cursor);
+}
+
 memoryText = ""
 popupID = noone
 
